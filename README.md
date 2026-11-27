@@ -48,7 +48,7 @@ The workflow helps reduce manual email management and makes email handling more 
 ![Email Classification](screenshots/email-classification.png)
 
 ### Google Sheets Results
-![Google Sheets Results](screenshots/google-sheets-results1.png)(screenshots/google-sheets-results2.png)
+![Google Sheets Results](screenshots/google-sheets-results1.png)
 
 ## Setup Instructions
 s
